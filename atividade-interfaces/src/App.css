@@ -1,0 +1,54 @@
+/* src/App.css */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+/* Botão */
+.btn-base {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+.azul { background-color: #007bff; }
+.verde { background-color: #28a745; }
+.vermelho { background-color: #dc3545; }
+
+/* Card Produto */
+.card-produto {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.preco {
+  color: #28a745;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Status */
+.status-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.indicador {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.online { background-color: limegreen; }
+.offline { background-color: gray; }
